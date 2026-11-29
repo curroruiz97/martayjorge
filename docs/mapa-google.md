@@ -68,7 +68,7 @@ Todo está en `CFG` al principio de `js/mapa.js`:
 - `zonas.recomendada` y `zonas.comoda`: los dos óvalos (centro, semiejes en metros y giro en grados).
 - `rotulos`: «Zona recomendada» y «¡la más cómoda!».
 - `puntos`: San Pablo y Plaza del Poniente (tarjeta con detalle), Catedral (icono y nombre), Plaza Mayor y
-  Plaza de Zorrilla (punto), Campo Grande (rótulo) y los tres hoteles recomendados (`tipo: 'hotel'`, chapa roja
+  Plaza de Zorrilla (punto), Campo Grande (rótulo) y los cuatro hoteles recomendados (`tipo: 'hotel'`, chapa roja
   con el número de su tarjeta en `index.html`). Los que llevan `destino` abren «¿Cómo llegar?».
 
 La leyenda («Dónde alojarse») es HTML normal en `index.html`: en pantallas anchas va encima del mapa, abajo a la

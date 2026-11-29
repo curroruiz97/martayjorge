@@ -19,7 +19,7 @@ fotos de lado a lado con los bordes a pincel; formulario de confirmación con ac
 | **Agenda** | San Pablo y el Palomar en acuarela y a pincel, unidos por un caminito rojo que serpentea y un avión que lo recorre; enlaces «¿Cómo llegar?» a Google Maps y «Añadir al calendario» |
 | **Transporte** | Coche (parking recomendado junto a la Catedral) y autocar |
 | **Alojamiento** | Texto y mapa de Google Maps con la zona recomendada (de la Plaza del Poniente a San Pablo) y la más cómoda (junto a Poniente), tarjetas de los lugares y leyenda. Icono de acuarela (almohada y llave) junto al título. Configuración: `docs/mapa-google.md` |
-| **Foto de la playa** | De lado a lado, aparece con una aguada |
+| **Foto de la pedida** | Entre Alojamiento y la confirmación: de lado a lado, aparece con una aguada |
 | **S.R.C.** | «S.R.C. · Se ruega confirmación» y el formulario: nombre, asistencia, acompañantes con sus nombres, plazas de autocar por trayecto, alergias por persona y mensaje. No pide correo |
 | **Lista de bodas** | Dos alianzas en acuarela junto al título (la de ella con el diamante engastado por fuera del aro) e IBAN en una sola línea con botón para copiarlo |
 | **Cierre** | «¡Os esperamos!» sobre el cielo de la foto del atardecer, que se ve entera. Es el final de la página |
