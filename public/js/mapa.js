@@ -20,7 +20,7 @@
  *
  * Qué dibuja: la zona recomendada (óvalo grande), la zona más cómoda junto a la Plaza del Poniente
  * (óvalo discontinuo), los rótulos de las dos zonas y los puntos de referencia (San Pablo, Poniente,
- * Plaza Mayor, Catedral, Plaza de Zorrilla y Campo Grande) y los tres hoteles recomendados, numerados
+ * Plaza Mayor, Catedral, Plaza de Zorrilla y Campo Grande) y los cuatro hoteles recomendados, numerados
  * como sus tarjetas. Los que tienen «¿Cómo llegar?» abren
  * una ventana al pulsarlos (ratón, dedo o teclado).
  * Sin secuestrar el scroll: gestureHandling «cooperative» (Ctrl + rueda en ordenador, dos dedos en móvil).
@@ -100,6 +100,12 @@
         detalle: '15 % de descuento · junto a la Plaza Mayor',
         pos: [41.65085, -4.72822],
         destino: 'Eurostars Valladolid, Calle de la Constitución 2, 47001 Valladolid'
+      },
+      {
+        tipo: 'hotel', numero: 4, nombre: 'Hotel París', etiqueta: 'París',
+        detalle: '10 % de descuento · junto a la Plaza Mayor',
+        pos: [41.65259, -4.72746],
+        destino: 'Hostal París, Calle Especería 2, 47001 Valladolid'
       },
       { tipo: 'punto', nombre: 'Plaza de Zorrilla', pos: [41.64780, -4.72930] },
       { tipo: 'texto', nombre: 'Campo Grande', pos: [41.64560, -4.73080], clase: 'mapa-rotulo--parque' }

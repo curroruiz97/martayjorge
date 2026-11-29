@@ -258,8 +258,8 @@
 .mapa__pie a { color: var(--rojo); }
 .mapa__pie a { display: inline-block; padding: .55rem .25rem; }   /* zona táctil de al menos 24 px de alto */
 
-/* ---------- INTERLUDIO (foto de la playa): de lado a lado, aparece con una aguada al entrar en pantalla ---------- */
-.interludio { --foco: 50% 62%; }
+/* ---------- INTERLUDIO (foto de la pedida): de lado a lado, aparece con una aguada al entrar en pantalla ---------- */
+.interludio { --foco: 50% 50%; }
 .interludio img { aspect-ratio: 1; }
 @media (min-width: 700px) {
   .interludio { width: 30rem; margin-inline: auto; }
